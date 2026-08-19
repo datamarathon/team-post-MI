@@ -1,0 +1,34 @@
+NOTE: Option OBS changed to 100.
+NOTE: Option FORMCHAR changed to |----|+|---+=|-/\<>*.
+NOTE: DATA WORK.FIXEDDATES
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote WORK.FIXEDDATES (20 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: DATA has_timevar
+
+
+NOTE: Read 20 rows from fixeddates.
+NOTE: Wrote has_timevar (20 rows, 15 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: ODS Graphics is ON (width=640px, height=480px, format=SVG).
+NOTE: PROC LIFETEST data=has_timevar
+
+NOTE: Using Python lifelines version 0.30.3
+NOTE: ODS plot written: survival_strata.spec.json
+NOTE: PROC LIFETEST completed.
+NOTE: PROC LIFETEST data=has_timevar
+
+NOTE: Using Python lifelines version 0.30.3
+NOTE: ODS plot written: survival_strata1.spec.json
+NOTE: PROC LIFETEST completed.

@@ -1,0 +1,356 @@
+                                                   The FREQ Procedure
+
+Table of HOSPITAL_EXPIRE_FLG by first_drug1
+
+Frequency
+Col Pct
+
+HOSPITAL_EXPIRE_FLG |      DOPA |       NOR |      Total
+--------------------+-----------+-----------+-----------
+N                   |         4 |         7 |         11
+                    |     44.44 |     77.78 |      61.11
+--------------------+-----------+-----------+-----------
+Y                   |         5 |         2 |          7
+                    |     55.56 |     22.22 |      38.89
+--------------------+-----------+-----------+-----------
+Total               |         9 |         9 |         18
+
+Statistics for Table of HOSPITAL_EXPIRE_FLG by first_drug1
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                1 2.1039       0.1469
+Likelihood Ratio Chi-Square               1 2.1569       0.1419
+Continuity Adj. Chi-Square                1 0.9351       0.3336
+Mantel-Haenszel Chi-Square                1 1.9870       0.1587
+
+Phi Coefficient                     -0.3419
+Contingency Coefficient              0.3235
+Cramer's V                          -0.3419
+
+WARNING: 50% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+Fisher's Exact Test
+----------------------------------
+Cell (1,1) Frequency (F)                            4
+Left-sided Pr <= F                             0.1674
+Right-sided Pr >= F                            0.9751
+
+Table Probability (P)                          0.1425
+Two-sided Pr <= P                              0.3348
+
+                                                   The FREQ Procedure
+
+Table of HOSPITAL_EXPIRE_FLG by first_drug1
+
+Frequency
+Col Pct
+
+HOSPITAL_EXPIRE_FLG |      BOTH |      DOPA |       NOR |      Total
+--------------------+-----------+-----------+-----------+-----------
+N                   |         1 |         4 |         7 |         12
+                    |     50.00 |     44.44 |     77.78 |      60.00
+--------------------+-----------+-----------+-----------+-----------
+Y                   |         1 |         5 |         2 |          8
+                    |     50.00 |     55.56 |     22.22 |      40.00
+--------------------+-----------+-----------+-----------+-----------
+Total               |         2 |         9 |         9 |         20
+
+Statistics for Table of HOSPITAL_EXPIRE_FLG by first_drug1
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                2 2.1759       0.3369
+Likelihood Ratio Chi-Square               2 2.2479       0.3250
+Mantel-Haenszel Chi-Square                1 1.5000       0.2207
+
+Phi Coefficient                      0.3298
+Contingency Coefficient              0.3132
+Cramer's V                           0.3298
+
+WARNING: 67% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+The LIFETEST Procedure
+
+
+Stratum 1: first_drug1 = BOTH
+
+
+                             Product-Limit Survival Estimates                              
+
+    time            Survival   Failure  Survival Standard Error  Number Failed  Number Left
+--------  --------  --------  --------  -----------------------  -------------  -----------
+  0.0000              1.0000    0.0000                   0.0000              0            2
+  5.0000              0.5000    0.5000                   0.3536              1            1
+  9.0000  *                                                                  1            0
+
+  NOTE: The marked survival times are censored observations.
+
+                        Quartile Estimates                        
+
+                                          95% Confidence Interval
+    Percent  Point Estimate  Transform         [Lower       Upper)
+-----------  --------------  -----------  -----------  -----------
+         75               .  LOGLOG             5.000            .
+         50               .  LOGLOG             5.000            .
+         25           5.000  LOGLOG             5.000            .
+
+    Mean  Standard Error
+--------  --------------
+   5.000               .
+
+  NOTE: The mean survival time and its standard error were underestimated because the largest observation was censored
+  and the estimation was restricted to the largest event time.                                                        
+
+Stratum 2: first_drug1 = DOPA
+
+
+                             Product-Limit Survival Estimates                              
+
+    time            Survival   Failure  Survival Standard Error  Number Failed  Number Left
+--------  --------  --------  --------  -----------------------  -------------  -----------
+  0.0000              1.0000    0.0000                   0.0000              0            9
+  2.0000                                                                     1            8
+  2.0000              0.7778    0.2222                   0.1386              2            7
+  7.0000              0.6667    0.3333                   0.1571              3            6
+  8.0000              0.5556    0.4444                   0.1656              4            5
+  9.0000  *                                                                  4            4
+ 11.0000  *                                                                  4            3
+ 14.0000  *                                                                  4            2
+ 14.0000  *                                                                  4            1
+ 18.0000              0.0000    1.0000                   0.0000              5            0
+
+  NOTE: The marked survival times are censored observations.
+
+                        Quartile Estimates                        
+
+                                          95% Confidence Interval
+    Percent  Point Estimate  Transform         [Lower       Upper)
+-----------  --------------  -----------  -----------  -----------
+         75          18.000  LOGLOG             8.000       18.000
+         50          18.000  LOGLOG             2.000       18.000
+         25           7.000  LOGLOG             2.000       18.000
+
+    Mean  Standard Error
+--------  --------------
+  12.111           2.549
+
+Stratum 3: first_drug1 = NOR
+
+
+                             Product-Limit Survival Estimates                              
+
+    time            Survival   Failure  Survival Standard Error  Number Failed  Number Left
+--------  --------  --------  --------  -----------------------  -------------  -----------
+  0.0000              1.0000    0.0000                   0.0000              0            9
+  5.0000  *                                                                  0            8
+  6.0000              0.8750    0.1250                   0.1169              1            7
+  7.0000              0.7500    0.2500                   0.1531              2            6
+ 10.0000  *                                                                  2            5
+ 10.0000  *                                                                  2            4
+ 10.0000  *                                                                  2            3
+ 10.0000  *                                                                  2            2
+ 10.0000  *                                                                  2            1
+ 12.0000  *                                                                  2            0
+
+  NOTE: The marked survival times are censored observations.
+
+                        Quartile Estimates                        
+
+                                          95% Confidence Interval
+    Percent  Point Estimate  Transform         [Lower       Upper)
+-----------  --------------  -----------  -----------  -----------
+         75               .  LOGLOG                 .            .
+         50               .  LOGLOG             6.000            .
+         25               .  LOGLOG             6.000            .
+
+    Mean  Standard Error
+--------  --------------
+   6.875           0.165
+
+  NOTE: The mean survival time and its standard error were underestimated because the largest observation was censored
+  and the estimation was restricted to the largest event time.                                                        
+
+       Summary of the Number of Censored and Uncensored Values       
+
+ Stratum  first_drug1     Total    Failed  Censored  Percent Censored
+--------  -----------  --------  --------  --------  ----------------
+       1  BOTH                2         1         1             50.00
+       2  DOPA                9         5         4             44.44
+       3  NOR                 9         2         7             77.78
+   Total                     20         8        12             60.00
+
+        Rank Statistics        
+
+first_drug1  Log-Rank  Wilcoxon
+-----------  --------  --------
+BOTH           0.4161    8.0000
+DOPA           0.8787   16.0000
+NOR           -1.2949  -24.0000
+
+Covariance Matrix for the Log-Rank Statistics
+
+first_drug1      BOTH      DOPA       NOR
+-----------  --------  --------  --------
+BOTH           0.5144   -0.2491   -0.2653
+DOPA          -0.2491    1.6634   -1.4143
+NOR           -0.2653   -1.4143    1.6797
+
+Covariance Matrix for the Wilcoxon Statistics
+
+first_drug1      BOTH       DOPA        NOR
+-----------  --------  ---------  ---------
+BOTH         153.2105   -74.1053   -79.1053
+DOPA         -74.1053   473.5789  -399.4737
+NOR          -79.1053  -399.4737   478.5789
+
+          Test of Equality over Strata          
+
+Test       Chi-Square        DF  Pr > Chi-Square
+---------  ----------  --------  ---------------
+Log-Rank       1.0929         2           0.5790
+Wilcoxon       1.3196         2           0.5169
+-2Log(LR)      1.3613         2           0.5063
+
+The LIFETEST Procedure
+
+
+Stratum 1: first_drug1 = BOTH
+
+
+                             Product-Limit Survival Estimates                              
+
+   htime            Survival   Failure  Survival Standard Error  Number Failed  Number Left
+--------  --------  --------  --------  -----------------------  -------------  -----------
+  0.0000              1.0000    0.0000                   0.0000              0            2
+  5.0000              0.5000    0.5000                   0.3536              1            1
+  9.0000  *                                                                  1            0
+
+  NOTE: The marked survival times are censored observations.
+
+                        Quartile Estimates                        
+
+                                          95% Confidence Interval
+    Percent  Point Estimate  Transform         [Lower       Upper)
+-----------  --------------  -----------  -----------  -----------
+         75               .  LOGLOG             5.000            .
+         50               .  LOGLOG             5.000            .
+         25           5.000  LOGLOG             5.000            .
+
+    Mean  Standard Error
+--------  --------------
+   5.000               .
+
+  NOTE: The mean survival time and its standard error were underestimated because the largest observation was censored
+  and the estimation was restricted to the largest event time.                                                        
+
+Stratum 2: first_drug1 = DOPA
+
+
+                             Product-Limit Survival Estimates                              
+
+   htime            Survival   Failure  Survival Standard Error  Number Failed  Number Left
+--------  --------  --------  --------  -----------------------  -------------  -----------
+  0.0000              1.0000    0.0000                   0.0000              0            9
+  2.0000                                                                     1            8
+  2.0000              0.7778    0.2222                   0.1386              2            7
+  7.0000              0.6667    0.3333                   0.1571              3            6
+  8.0000              0.5556    0.4444                   0.1656              4            5
+  9.0000  *                                                                  4            4
+ 11.0000  *                                                                  4            3
+ 14.0000  *                                                                  4            2
+ 14.0000  *                                                                  4            1
+ 18.0000              0.0000    1.0000                   0.0000              5            0
+
+  NOTE: The marked survival times are censored observations.
+
+                        Quartile Estimates                        
+
+                                          95% Confidence Interval
+    Percent  Point Estimate  Transform         [Lower       Upper)
+-----------  --------------  -----------  -----------  -----------
+         75          18.000  LOGLOG             8.000       18.000
+         50          18.000  LOGLOG             2.000       18.000
+         25           7.000  LOGLOG             2.000       18.000
+
+    Mean  Standard Error
+--------  --------------
+  12.111           2.549
+
+Stratum 3: first_drug1 = NOR
+
+
+                             Product-Limit Survival Estimates                              
+
+   htime            Survival   Failure  Survival Standard Error  Number Failed  Number Left
+--------  --------  --------  --------  -----------------------  -------------  -----------
+  0.0000              1.0000    0.0000                   0.0000              0            9
+  5.0000  *                                                                  0            8
+  6.0000              0.8750    0.1250                   0.1169              1            7
+  7.0000              0.7500    0.2500                   0.1531              2            6
+ 10.0000  *                                                                  2            5
+ 10.0000  *                                                                  2            4
+ 10.0000  *                                                                  2            3
+ 10.0000  *                                                                  2            2
+ 10.0000  *                                                                  2            1
+ 12.0000  *                                                                  2            0
+
+  NOTE: The marked survival times are censored observations.
+
+                        Quartile Estimates                        
+
+                                          95% Confidence Interval
+    Percent  Point Estimate  Transform         [Lower       Upper)
+-----------  --------------  -----------  -----------  -----------
+         75               .  LOGLOG                 .            .
+         50               .  LOGLOG             6.000            .
+         25               .  LOGLOG             6.000            .
+
+    Mean  Standard Error
+--------  --------------
+   6.875           0.165
+
+  NOTE: The mean survival time and its standard error were underestimated because the largest observation was censored
+  and the estimation was restricted to the largest event time.                                                        
+
+       Summary of the Number of Censored and Uncensored Values       
+
+ Stratum  first_drug1     Total    Failed  Censored  Percent Censored
+--------  -----------  --------  --------  --------  ----------------
+       1  BOTH                2         1         1             50.00
+       2  DOPA                9         5         4             44.44
+       3  NOR                 9         2         7             77.78
+   Total                     20         8        12             60.00
+
+        Rank Statistics        
+
+first_drug1  Log-Rank  Wilcoxon
+-----------  --------  --------
+BOTH           0.4161    8.0000
+DOPA           0.8787   16.0000
+NOR           -1.2949  -24.0000
+
+Covariance Matrix for the Log-Rank Statistics
+
+first_drug1      BOTH      DOPA       NOR
+-----------  --------  --------  --------
+BOTH           0.5144   -0.2491   -0.2653
+DOPA          -0.2491    1.6634   -1.4143
+NOR           -0.2653   -1.4143    1.6797
+
+Covariance Matrix for the Wilcoxon Statistics
+
+first_drug1      BOTH       DOPA        NOR
+-----------  --------  ---------  ---------
+BOTH         153.2105   -74.1053   -79.1053
+DOPA         -74.1053   473.5789  -399.4737
+NOR          -79.1053  -399.4737   478.5789
+
+          Test of Equality over Strata          
+
+Test       Chi-Square        DF  Pr > Chi-Square
+---------  ----------  --------  ---------------
+Log-Rank       1.0929         2           0.5790
+Wilcoxon       1.3196         2           0.5169
+-2Log(LR)      1.3613         2           0.5063
+

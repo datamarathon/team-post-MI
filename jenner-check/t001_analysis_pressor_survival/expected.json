@@ -1,0 +1,17 @@
+{
+  "_captured_at": "2026-08-19T05:58:00Z",
+  "_captured_run_id": "r_b0d4e9371eb04c5198b23feef019e15d",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote WORK.FIXEDDATES (20 rows, 11 columns).",
+    "NOTE: PROC FREQ statement used.",
+    "NOTE: Wrote has_timevar (20 rows, 15 columns).",
+    "NOTE: PROC LIFETEST completed."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

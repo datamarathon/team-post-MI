@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_analysis_pressor_survival",
+  "source_file": "analysis.sas",
+  "source_blob_sha": "2fa9ee411c02fa72289f9b38e550c36c9b60f6cc",
+  "source_commit": "c72de5f70a8ee1dc7b12e66cb974866af7fca9d5",
+  "notes": "Compares in-hospital mortality (PROC FREQ chi-square/Fisher's exact) and survival time (PROC LIFETEST, two endpoints, stratified by pressor) between dopamine and norepinephrine for post-MI cardiogenic shock. Original INFILE reads a semicolon-delimited CSV from a hardcoded Dropbox path not present in the repo (patient-level MIMIC II export); replaced with 20 rows of fabricated synthetic data matching the exact informat/column layout. Corrected 'first_drug' to 'first_drug1' in the two PROC FREQ steps (apparent typo in the original - first_drug1 is the actual column name used everywhere else, including both PROC LIFETEST steps and the source SQL)."
+}
